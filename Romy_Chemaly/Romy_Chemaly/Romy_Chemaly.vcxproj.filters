@@ -37,6 +37,8 @@
       <Filter>Fichiers sources</Filter>
     </ClCompile>
     <ClCompile Include="AmericanPutOption.cpp">
+      <Filter>Fichiers sources</Filter>
+    </ClCompile>
     <ClCompile Include="BlackScholesPricer.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
@@ -82,6 +84,8 @@
       <Filter>Fichiers d%27en-tête</Filter>
     </ClInclude>
     <ClInclude Include="AmericanPutOption.h">
+      <Filter>Fichiers d%27en-tête</Filter>
+    </ClInclude>
     <ClInclude Include="BlackScholesPricer.h">
       <Filter>Fichiers d%27en-tête</Filter>
     </ClInclude>
