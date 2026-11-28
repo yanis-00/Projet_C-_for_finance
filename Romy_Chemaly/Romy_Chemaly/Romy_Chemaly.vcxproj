@@ -125,6 +125,9 @@
   <ItemGroup>
     <ClCompile Include="AsianOption.cpp" />
     <ClCompile Include="BlackScholesMCPricer.cpp" />
+    <ClCompile Include="AmericanCallOption.cpp" />
+    <ClCompile Include="AmericanOption.cpp" />
+    <ClCompile Include="AmericanPutOption.cpp" />
     <ClCompile Include="BlackScholesPricer.cpp" />
     <ClCompile Include="CallOption.cpp" />
     <ClCompile Include="CRRPricer.cpp" />
@@ -139,6 +142,9 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AsianOption.h" />
+    <ClInclude Include="AmericanCallOption.h" />
+    <ClInclude Include="AmericanOption.h" />
+    <ClInclude Include="AmericanPutOption.h" />
     <ClInclude Include="BinaryTree.h" />
     <ClInclude Include="BlackScholesMCPricer.h" />
     <ClInclude Include="BlackScholesPricer.h" />

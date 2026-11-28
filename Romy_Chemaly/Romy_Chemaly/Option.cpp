@@ -1,10 +1,18 @@
 #include "Option.h"
 
-// ... (constructeur et getExpiry déjà codés en Partie I) ...
+Option::Option(double expiry) : _expiry(expiry) {
+}
+
+double Option::getExpiry() {
+    return _expiry;
+}
 
 double Option::payoffPath(std::vector<double> prices) {
-    // Retourne h(S_tm), soit le payoff évalué sur le dernier prix de la trajectoire
     return payoff(prices.back());
+}
+
+bool Option::isAmericanOption() {
+    return false;
 }
 
 bool Option::isAsianOption() {
